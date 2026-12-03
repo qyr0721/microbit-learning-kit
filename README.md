@@ -4,7 +4,7 @@ micro:bit 学习套件 A / B(2) / C 套餐的配套资料，已**去除压缩密
 
 ## 下载
 
-全部文件以分卷形式存放在 [Releases](../../releases) 中，按包分组，单个分卷 500 MB：
+全部文件以分卷形式存放在 [Releases](https://github.com/qyr0721/microbit-learning-kit/releases/latest) 中，单个分卷 500 MB：
 
 | 套餐 | 分卷 | 解压后大小 | 文件数 |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ micro:bit 学习套件 A / B(2) / C 套餐的配套资料，已**去除压缩密
 | B（2）套餐 | `microbit-B2.part1~4.rar`（4 卷） | 2.0 GB | 143 |
 | C 套餐 | `microbit-C.part1~2.rar`（2 卷） | 598 MB | 56 |
 
-同目录下 `SHA256SUMS.txt` 为各分卷的 SHA-256 校验值。
+各分卷的 SHA-256 见仓库内 [`SHA256SUMS.txt`](SHA256SUMS.txt)，上传后已与 GitHub 记录的摘要逐一核对，全部一致。
 
 ## 解压
 
